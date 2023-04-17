@@ -35,5 +35,3 @@ ReactifyUI is an actively developed library with regular updates and improvement
 
 ## Conclusion
 ReactifyUI is a powerful and intuitive UI component library that provides developers with a range of pre-built components and features that make building modern user interfaces a breeze. With its highly customizable styles, simple API, and responsive design, ReactifyUI enables developers to create beautiful and functional UIs quickly and easily. The comprehensive documentation and active community support make it easy for developers to get started and stay up-to-date on the latest features and improvements.
-
-mahdi hazrati 2023 / 04 / 17
